@@ -370,7 +370,7 @@ ifdef CONFIG_GAMECUBE_COMMON
 MODFLAGS	= -fsched-spec-load -fforce-addr -fsingle-precision-constant \
 		-fivopts -fbranch-target-load-optimize -pipe -mtune=750 -mcpu=750
 else
-MODFLAGS	= -fsched-spec-load -fivopts -fbranch-target-load-optimize -pipe
+MODFLAGS	= -fsched-spec-load -fivopts -fbranch-target-load-optimize -pipe -mcpu=75000
 endif
 CFLAGS_MODULE   = $(MODFLAGS)
 AFLAGS_MODULE   =
